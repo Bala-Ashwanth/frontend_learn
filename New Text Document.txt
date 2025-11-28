@@ -1,0 +1,1 @@
+display: Inline, block, inline-block
